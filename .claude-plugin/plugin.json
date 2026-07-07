@@ -1,0 +1,11 @@
+{
+  "name": "secretario",
+  "version": "0.1.0",
+  "description": "Secretario pessoal para Claude: triagem e analise de e-mails (Gmail/Outlook), organizacao de inbox com taxonomia proposta a partir da caixa real, gestao de agenda (Google Calendar/Outlook), briefing diario automatizavel e organizacao do Google Drive. Sempre propoe antes de executar.",
+  "author": {
+    "name": "Michael Farias",
+    "email": "michaelgfarias@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["email", "gmail", "outlook", "calendar", "agenda", "drive", "produtividade", "secretario"]
+}

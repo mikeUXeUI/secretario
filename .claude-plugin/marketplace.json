@@ -1,0 +1,14 @@
+{
+  "name": "secretario",
+  "owner": {
+    "name": "Michael Farias",
+    "email": "michaelgfarias@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "secretario",
+      "source": "./",
+      "description": "Secretario pessoal: triagem de e-mails, organizacao de inbox, gestao de agenda, briefing diario e organizacao de Drive. Propoe antes de executar."
+    }
+  ]
+}
